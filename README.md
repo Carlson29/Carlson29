@@ -33,6 +33,16 @@ A Java web application supporting secure authentication, encrypted one-to-one an
 
 ---
 
+### [FastJobs — location-aware skilled-labour marketplace](https://github.com/Carlson29/FastJobs)
+
+> **🏆 Presented at the DkIT Computing Expo 2025**
+
+A PHP and MySQL web application that connects customers with nearby skilled workers. Customers can find workers by location and trade category, view profiles, exchange text, image, and video messages, and browse a jobs feed filtered by distance. The system uses a front controller, PDO-based data-access classes, browser geolocation, and the Google Maps Distance Matrix API for travel distances, with PHPUnit tests for the data layer against a separate test database.
+
+`PHP` `JavaScript` `MySQL` `Google Maps API` `PHPUnit`
+
+---
+
 ### [SaveThePlanet — renewable-energy recovery and EV charging](https://github.com/MarcoLadeira/SaveThePlanet)
 
 > **🏆 Presented at Microsoft Hackathon — Hack the Climate 2026**
@@ -73,7 +83,6 @@ A deep-learning image-classification project that fine-tunes MobileNetV2 to reco
 
 | Project | Engineering value | Technology |
 | --- | --- | --- |
-| [FastJobs Marketplace](https://github.com/Carlson29/FastJobs) | Location-aware marketplace connecting customers with nearby skilled workers; presented at the DkIT Computing Expo 2025 | PHP, JavaScript, MySQL, Google Maps API |
 | [UK Collision Data Dashboard](https://github.com/Carlson29/UK-Collision-Data-Dashboard) | Interactive exploration of 48,201 road collisions using maps, filters, indicators, and risk analysis · [Live dashboard](https://019de9c2-b858-502c-496c-abe2e98ca1cd.share.connect.posit.cloud/) | Python, Shiny, Plotly, pandas |
 | [Attacking Footballers' Market Value](https://github.com/Carlson29/Attacking-Football-Players-Value) | Statistical analysis of 11,145 players using hypothesis tests, feature analysis, and interpretable regression modelling | Python, pandas, statsmodels, Data Visualisation |
 | [CA3 Library Management System](https://github.com/MercySoh/CA3Library) | Team-built library platform covering secure authentication, catalogue workflows, borrowing, returns, fees, and automated tests | Java, JSP, Servlets, JDBC, MySQL, JUnit |
